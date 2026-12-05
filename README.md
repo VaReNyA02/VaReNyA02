@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Varenya 👋
 
-<!--
-**VaReNyA02/VaReNyA02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst based in Leeds, UK, with 3+ years' experience in reporting, dashboards and data quality.
+MSc Cyber Security & Data Analytics (Distinction), Loughborough University London.
 
-Here are some ideas to get you started:
+**Tools:** SQL · Power BI (DAX, Power Query) · Python · Excel · Tableau · SAS · R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[Uber Fare Prediction](https://github.com/VaReNyA02/UBER-FARE-PREDICTION)** – data cleaning, feature engineering and regression on ~200k trips (Python)
+- **[Tableau Dashboards](https://github.com/VaReNyA02/TABLEAU-DASHBOARDS)** – interactive COVID-19 analysis: maps, trends and dual-axis charts
+- **[IoT Security Simulation](https://github.com/VaReNyA02/iota-iot-security)** – simulated IoT data pipeline with MQTT, Docker and IOTA (MSc project)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/varenya-bhatt) · varenyaab@gmail.com
